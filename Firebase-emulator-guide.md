@@ -8,6 +8,7 @@
 1. Open terminal and cd to folder that contains the project, or if you use VSCode, just open project with VSCode
 2. Run command: `firebase init`
 3. Use arrow key to move, and press space at emulators to choose, press enter to coninue
+4. Choose `Emulators`
 4. Choose `Authentication Emulator`
 5. Add env: `FIREBASE_AUTH_EMULATOR_HOST=localhost:9099` for firebase to know to use emulator
 5. Complete other steps
