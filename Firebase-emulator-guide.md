@@ -10,7 +10,7 @@
 3. Use arrow key to move, and press space at emulators to choose, press enter to coninue
 4. Choose `Emulators`
 4. Choose `Authentication Emulator`
-5. Add env: `FIREBASE_AUTH_EMULATOR_HOST=localhost:9099` for firebase to know to use emulator
+5. Add env: `FIREBASE_AUTH_EMULATOR_HOST=127.0.0.1:9099` for firebase to know to use emulator
 5. Complete other steps
 
 ### Start emulator: 
