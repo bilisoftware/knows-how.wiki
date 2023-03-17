@@ -1,6 +1,6 @@
 ### Install firebase CLI tool: [Docs: https://firebase.google.com/docs/emulator-suite/install_and_configure](https://firebase.google.com/docs/emulator-suite/install_and_configure)
 
-1. Install: `npm i -g firebase`
+1. Install: `npm i -g firebase-tools`
 2. Open terminal and run: `firebase login` and complete login step
 
 ### Setup with project:
