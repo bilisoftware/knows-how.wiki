@@ -1,4 +1,4 @@
-# FE coding convention
+
 
 
 Một phần mềm khi trong quá trình phát triển thường dành phần lớn thời gian từ 40-80% để duy trì và bảo trì phần mềm, vì vậy công việc của một developer không chỉ là viết code để xây dựng ứng dụng đó, mà còn phải tuân thủ theo các quy định code (coding convention) để giúp những dòng code mình tạo ra giúp người sau dễ đọc, dễ bảo trì và có thể tái sử dụng, vì lẽ đó sau đây là một số các coding convention mà Bili Devs nên tuân thủ:<br />
