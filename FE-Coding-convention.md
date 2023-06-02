@@ -4,14 +4,6 @@
 
 
 Một phần mềm khi trong quá trình phát triển thường dành phần lớn thời gian từ 40-80% để duy trì và bảo trì phần mềm, vì vậy công việc của một developer không chỉ là viết code để xây dựng ứng dụng đó, mà còn phải tuân thủ theo các quy định code (coding convention) để giúp những dòng code mình tạo ra giúp người sau dễ đọc, dễ bảo trì và có thể tái sử dụng, vì lẽ đó sau đây là một số các coding convention mà Bili Devs nên tuân thủ:<br />
-## Import rules: <br />
-việc import phải được sắp xếp theo thứ tự sau: <br />
-```
-import React from 'react'
-import Thư Viện; ví dụ: import {Box} from 'native-base'
-import * as ''; ví dụ: import * as lodash from 'lodash"
-import file components; ví dụ: import Header from './Header'
-```
 
 ## File structures <br />
 ```
@@ -60,7 +52,6 @@ import file components; ví dụ: import Header from './Header'
 - Khi tạo biến không sử dụng var
 - Sử dụng arrow function để code clean
 - Đặt comment code giải thích ‘Tại Sao’ lại handle như vậy ở những chỗ dễ gây confuse cho người sau
-- Thống nhất khi import lodash thì sẽ là import lodash from ‘lodash’
 - Bỏ console.log trước khi commit code (cái này trong dự án có thể cài tool để nhắc)
 - Commit message phải có nghĩa, rõ ràng code trong commit đó là làm gì, ví dụ implement login ui, mapping api for login screen, fix bug ticket ‘id ticket’,… không được đặt chung chung như fix bug,…
 - Validate form phải sử dụng React Hook Form không validate manual 
