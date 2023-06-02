@@ -28,6 +28,7 @@ Một phần mềm khi trong quá trình phát triển thường dành phần l�
 <img width="605" alt="Ảnh chụp Màn hình 2023-06-02 lúc 14 07 52" src="https://github.com/bilisoftware/knows-how/assets/95064792/56d3ae01-e483-462f-8273-121167bb10ff">
 
 ## Constants
+- Khi tạo biến sẽ chỉ sử dụng let hoặc constant, ko sử dụng var
 - Không được dùng các giá trị đơn lẻ để so sánh, truyền lên gọi api,… mà phải đặt thành constant để nhỡ sau này có thay đổi thì chỉ việc thay đổi 1 chỗ, tránh bị bỏ sót gây ra bug
 <img width="482" alt="Ảnh chụp Màn hình 2023-06-02 lúc 14 15 04" src="https://github.com/bilisoftware/knows-how/assets/95064792/2d079aa5-80b1-4654-b317-6d29a39ca931">
 
@@ -43,16 +44,19 @@ Một phần mềm khi trong quá trình phát triển thường dành phần l�
 
 ## Lodash
 - Trong dự án, Bili Devs sẽ thống nhất sử dụng:
-```import lodash from 'lodash'```
-Điều này tránh việc 2 người thay đổi chung 1 file, người trước ```import * as```, còn người sau lại ```import lodash``` làm file đó bị conflict dẫn đến code của người sau ko chạy như mong muốn với những gì người trước đã làm
+```import _ from 'lodash'```
+Điều này tránh việc 2 người thay đổi chung 1 file, người trước ```import _ ```, còn người sau lại ```import lodash``` làm file đó bị conflict dẫn đến code của người sau ko chạy như mong muốn với những gì người trước đã làm
+
+## Props
+- Khi nhận props vào một component sử dụng destructuring để lấy giá trị, nhận props theo cách này sẽ sử dụng trực tiếp được props đó ngay giúp giảm số lượng code
+<img width="393" alt="Ảnh chụp Màn hình 2023-06-02 lúc 14 50 35" src="https://github.com/bilisoftware/knows-how/assets/95064792/7570907a-49e7-4dd9-a573-79c90bdecf10">
 
 ### Note:
 - Luôn sử dụng optional chaining ‘?.’ để giảm thiểu undefined data gây ra crash app
-- Khi nhận props vào một component sử dụng destructuring để lấy giá trị
-- Khi tạo biến không sử dụng var
-- Sử dụng arrow function để code clean
+- Sử dụng arrow function để code cleaner
 - Đặt comment code giải thích ‘Tại Sao’ lại handle như vậy ở những chỗ dễ gây confuse cho người sau
 - Bỏ console.log trước khi commit code (cái này trong dự án có thể cài tool để nhắc)
 - Commit message phải có nghĩa, rõ ràng code trong commit đó là làm gì, ví dụ implement login ui, mapping api for login screen, fix bug ticket ‘id ticket’,… không được đặt chung chung như fix bug,…
 - Validate form phải sử dụng React Hook Form không validate manual 
 - Coding UI sử dụng Native Base, Chakra Ui, Material Ui
+- Không tự ý thêm thư viện ngoài những cái có sẵn mà chưa có sự xác nhận của leader
