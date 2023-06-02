@@ -25,6 +25,7 @@ import file components; ví dụ: import Header from './Header'
   └── hooks - folder with custom hooks use for components
   └──common ( nếu có các component tái sử dụng được trong cả module đó thì di chuyển vào đây )
   ```
+![z4397773035667_d81239d66a5058c6d17492d6120f7c1b](https://github.com/bilisoftware/loyalty-event-manage/assets/116529003/9adcf8ee-f6c0-41d1-b5bc-911b73fe9ffb)
   ## Naming convention:
   ``` 
 File name luôn được đặt theo kiểu PascalCase ví dụ: RegisterForm
